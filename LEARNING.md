@@ -75,3 +75,7 @@
 ### 11/30/2026 - Optimizing Dockerfiles for Multi-Stage Builds
 - Completed learning segment on: *Constructed metadata snapshots to track workspace code quality statistics.*
 - Sandbox action completed: `Refined README stats layout with progress bars.`
+
+### 12/2/2026 - Git Workflows & Automated Pipelines
+- Completed learning segment on: *Refactored asynchronous operations using modern error handling practices.*
+- Sandbox action completed: `Configured custom workflow properties inside the action configuration.`
