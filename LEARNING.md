@@ -79,3 +79,7 @@
 ### 12/2/2026 - Git Workflows & Automated Pipelines
 - Completed learning segment on: *Refactored asynchronous operations using modern error handling practices.*
 - Sandbox action completed: `Configured custom workflow properties inside the action configuration.`
+
+### 12/4/2026 - TypeScript Generics & Conditional Types
+- Completed learning segment on: *Created comprehensive unit tests for custom helpers and logic paths.*
+- Sandbox action completed: `Refined README stats layout with progress bars.`
